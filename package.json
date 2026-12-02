@@ -1,0 +1,9 @@
+{
+  "name": "central-indicadores",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gera indicadores fundamentalistas das empresas da B3 a partir dos dados abertos da CVM (usado pelo app Central).",
+  "scripts": { "build": "node build.mjs", "test": "node test.mjs" },
+  "dependencies": { "fflate": "^0.8.2" }
+}
